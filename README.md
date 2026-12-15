@@ -64,5 +64,148 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-ZapCap is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
-- https://zapcap.ai
+ZapCap provides AI-powered video captioning, translation, and dubbing services. Its platform automates subtitle generation, multi‑language dubbing, and video editing tools such as trimming, overlays, and auto‑tags. Users can create short‑form clips, add custom fonts, and integrate via API for dynamic caption overlays, webhooks, and make.com automation. The service targets creators, marketers, agencies, and developers seeking scalable video accessibility and engagement solutions.
+
+**Areas:** Company · AI · Video · Captioning · Dubbing
+
+## ZapCap on APIs.io
+
+Everything profiled for ZapCap is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/zapcap-ai/](https://apis.io/providers/zapcap-ai/)** — or go straight to one of the APIs or properties below.
+
+### APIs (5)
+
+- [ZapCap Billing API](https://apis.io/apis/zapcap-ai/zapcap-ai-billing-api/) — Your remaining API credit.
+- [ZapCap Fonts API](https://apis.io/apis/zapcap-ai/zapcap-ai-fonts-api/) — Upload your own fonts and use them in caption styles.
+- [ZapCap Templates API](https://apis.io/apis/zapcap-ai/zapcap-ai-templates-api/) — Caption styles to pass as `templateId` when you create a task.
+- [ZapCap Usage API](https://apis.io/apis/zapcap-ai/zapcap-ai-usage-api/) — What your video tasks cost, in total or split by the `tag` you set on each task.
+- [ZapCap Videos API](https://apis.io/apis/zapcap-ai/zapcap-ai-videos-api/) — Add videos, then caption, translate, dub, edit or clip them with tasks.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Zapcap Ai Webhooks](https://apis.io/asyncapis/zapcap-ai/zapcap-ai-webhooks/)
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [ZapCap Agentic Access](https://apis.io/agentic-access/zapcap-ai/zapcap-ai-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [CreateVideoClipTaskRequestDto](https://apis.io/schemas/zapcap-ai/zapcap-ai-create-video-clip-task-request-dto/)
+- [CreateVideoTaskRequestDto](https://apis.io/schemas/zapcap-ai/zapcap-ai-create-video-task-request-dto/)
+- [CreateVideoTranslationTasksRequestDto](https://apis.io/schemas/zapcap-ai/zapcap-ai-create-video-translation-tasks-request-dto/)
+- [EditTaskResponseDto](https://apis.io/schemas/zapcap-ai/zapcap-ai-edit-task-response-dto/)
+- [GetVideoTaskResponseDto](https://apis.io/schemas/zapcap-ai/zapcap-ai-get-video-task-response-dto/)
+- [UpdateWordEntryDto](https://apis.io/schemas/zapcap-ai/zapcap-ai-update-word-entry-dto/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Zapcap Ai Context](https://apis.io/jsonld/zapcap-ai/zapcap-ai-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [ZapCap API Rules](https://apis.io/rules/zapcap-ai/zapcap-ai-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [ZapCap Authentication](https://apis.io/security/zapcap-ai/zapcap-ai-authentication/)
+- [ZapCap Domain Security](https://apis.io/security/zapcap-ai/zapcap-ai-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [ZapCap Plans Pricing](https://apis.io/plans/zapcap-ai/zapcap-ai-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [ZapCap Rate Limits](https://apis.io/rate-limits/zapcap-ai/zapcap-ai-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://zapcap.ai)
+- [Documentation](https://platform.zapcap.ai/docs/)
+- [Getting started](https://platform.zapcap.ai/docs/quickstart)
+- [Pricing](https://app.zapcap.ai/pricing)
+- [Blog](https://zapcap.ai/blog/)
+- [Terms of service](https://zapcap.ai/terms-of-service/)
+- [Privacy policy](https://zapcap.ai/privacy-policy/)
+
+## API Evangelist rating
+
+**Kin Score 58.4** — strong · rubric 0.30.0 · scored 2026-12-15
+
+| Facet | Score |
+|---|---|
+| Discoverability | 73.2 |
+| Contract quality | 71.4 |
+| Contract governance | 79.1 |
+| Operational transparency | 24.3 |
+| Developer ergonomics | 42.1 |
+| Access clarity | 59.1 |
+
+**Agent readiness 66.8** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | verified |
+| Event Surface Described | verified |
+| Agent Skills | unknown |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | yes |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 17.3** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/zapcap-ai/](https://apis.io/providers/zapcap-ai/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for ZapCap: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/zapcap-ai/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
