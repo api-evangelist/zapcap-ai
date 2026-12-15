@@ -1,0 +1,29 @@
+aid: zapcap-ai
+name: ZapCap
+description: 'ZapCap is a company surfaced via the API Evangelist harvest backlog (source: new-submission)
+  and added to the network as a stub for full-pipeline profiling.'
+url: https://artifacts.apis.io/zapcap-ai/apis.yml
+x-type: company
+x-source: harvest:new-submission
+x-tier: stub
+x-tier-reason: harvest
+specificationVersion: '0.20'
+created: '2026-12-15'
+modified: '2026-12-15'
+tags:
+- Company
+apis: []
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+- FN: APIs.json
+  email: info@apis.io
+common:
+- type: Website
+  url: https://zapcap.ai
+- type: Documentation
+  url: https://platform.zapcap.ai/docs/
+x-submission-notes: Owner request 12-14 (Najji Muhammed, founder). OpenAPI 3.0 at https://api.zapcap.ai/api-json
+  (18 paths); pricing https://platform.zapcap.ai/docs/billing/; llms.txt https://zapcap.ai/llms.txt. Captions
+  burn-in/overlay, dubbing 65 languages, clip selection to 9:16 shorts.
+x-submission-probe: '12-15: spec 200 (OAS 3.0.0, 18 paths), docs 200, llms.txt 200, invented path 404'
